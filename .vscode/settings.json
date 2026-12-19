@@ -1,0 +1,13 @@
+{
+    "makefile.configureOnOpen": false,
+    "makefile.makePath": "C:/Program Files (x86)/Dev-Cpp/MinGW64/bin/mingw32-make.exe",
+
+    // For the "C/C++ Compile Run" extension (F6 or Ctrl+6, with main.cpp open).
+    // It only compiles the open file, so the other sources are listed here.
+    "c-cpp-compile-run.cpp-compiler": "C:\\Program Files (x86)\\Dev-Cpp\\MinGW64\\bin\\g++.exe",
+    "c-cpp-compile-run.cpp-flags": "-std=c++11 -O2 -Wall -Wextra",
+    "c-cpp-compile-run.cpp-linker-flags": "AIPlayer.cpp Board.cpp ConsoleUI.cpp GameEngine.cpp GameState.cpp Leaderboard.cpp LineGame.cpp Player.cpp SaveGame.cpp Search.cpp TextUtil.cpp UltimateGame.cpp -static",
+    "c-cpp-compile-run.debugger-path": "C:\\Program Files (x86)\\Dev-Cpp\\MinGW64\\bin\\gdb.exe",
+    "c-cpp-compile-run.output-location": "${workspaceFolder}",
+    "c-cpp-compile-run.skip-if-compiled": false
+}

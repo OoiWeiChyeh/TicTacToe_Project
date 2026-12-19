@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Play Tic-Tac-Toe",
+            "type": "node-terminal",
+            "request": "launch",
+            "command": ".\\build\\tictactoe.exe",
+            "cwd": "${workspaceFolder}",
+            "preLaunchTask": "Build"
+        }
+    ]
+}
