@@ -1,0 +1,9 @@
+# Build output
+build/
+*.o
+*.exe
+
+# Local game data
+save_slot*.txt
+*.tmp
+*.tmp.txt

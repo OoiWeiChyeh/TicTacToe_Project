@@ -4,13 +4,13 @@
 CPP      = g++.exe
 CC       = gcc.exe
 WINDRES  = windres.exe
-OBJ      = main.o game.o
-LINKOBJ  = main.o game.o
-LIBS     = -L"C:/Program Files (x86)/Dev-Cpp/MinGW64/lib" -L"C:/Program Files (x86)/Dev-Cpp/MinGW64/x86_64-w64-mingw32/lib" -static-libgcc
+OBJ      = src/AIPlayer.o src/Board.o src/ConsoleUI.o src/GameEngine.o src/GameState.o src/Leaderboard.o src/LineGame.o src/Player.o src/SaveGame.o src/Search.o src/TextUtil.o src/UltimateGame.o src/main.o
+LINKOBJ  = src/AIPlayer.o src/Board.o src/ConsoleUI.o src/GameEngine.o src/GameState.o src/Leaderboard.o src/LineGame.o src/Player.o src/SaveGame.o src/Search.o src/TextUtil.o src/UltimateGame.o src/main.o
+LIBS     = -L"C:/Program Files (x86)/Dev-Cpp/MinGW64/lib" -L"C:/Program Files (x86)/Dev-Cpp/MinGW64/x86_64-w64-mingw32/lib" -static-libgcc -static
 INCS     = -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/x86_64-w64-mingw32/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include"
 CXXINCS  = -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/x86_64-w64-mingw32/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include/c++"
 BIN      = TicTacToe_Project.exe
-CXXFLAGS = $(CXXINCS) -std=c++11
+CXXFLAGS = $(CXXINCS) -std=c++11 -O2
 CFLAGS   = $(INCS) -std=c++11
 RM       = rm.exe -f
 
@@ -24,8 +24,41 @@ clean: clean-custom
 $(BIN): $(OBJ)
 	$(CPP) $(LINKOBJ) -o $(BIN) $(LIBS)
 
-main.o: main.cpp
-	$(CPP) -c main.cpp -o main.o $(CXXFLAGS)
+src/AIPlayer.o: src/AIPlayer.cpp
+	$(CPP) -c src/AIPlayer.cpp -o src/AIPlayer.o $(CXXFLAGS)
 
-game.o: game.cpp
-	$(CPP) -c game.cpp -o game.o $(CXXFLAGS)
+src/Board.o: src/Board.cpp
+	$(CPP) -c src/Board.cpp -o src/Board.o $(CXXFLAGS)
+
+src/ConsoleUI.o: src/ConsoleUI.cpp
+	$(CPP) -c src/ConsoleUI.cpp -o src/ConsoleUI.o $(CXXFLAGS)
+
+src/GameEngine.o: src/GameEngine.cpp
+	$(CPP) -c src/GameEngine.cpp -o src/GameEngine.o $(CXXFLAGS)
+
+src/GameState.o: src/GameState.cpp
+	$(CPP) -c src/GameState.cpp -o src/GameState.o $(CXXFLAGS)
+
+src/Leaderboard.o: src/Leaderboard.cpp
+	$(CPP) -c src/Leaderboard.cpp -o src/Leaderboard.o $(CXXFLAGS)
+
+src/LineGame.o: src/LineGame.cpp
+	$(CPP) -c src/LineGame.cpp -o src/LineGame.o $(CXXFLAGS)
+
+src/Player.o: src/Player.cpp
+	$(CPP) -c src/Player.cpp -o src/Player.o $(CXXFLAGS)
+
+src/SaveGame.o: src/SaveGame.cpp
+	$(CPP) -c src/SaveGame.cpp -o src/SaveGame.o $(CXXFLAGS)
+
+src/Search.o: src/Search.cpp
+	$(CPP) -c src/Search.cpp -o src/Search.o $(CXXFLAGS)
+
+src/TextUtil.o: src/TextUtil.cpp
+	$(CPP) -c src/TextUtil.cpp -o src/TextUtil.o $(CXXFLAGS)
+
+src/UltimateGame.o: src/UltimateGame.cpp
+	$(CPP) -c src/UltimateGame.cpp -o src/UltimateGame.o $(CXXFLAGS)
+
+src/main.o: src/main.cpp
+	$(CPP) -c src/main.cpp -o src/main.o $(CXXFLAGS)
